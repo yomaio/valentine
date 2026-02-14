@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valentines</title>
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+
+    <div class="card" id="main-card">
+        <img src="img/achievement.svg" id="achievement" alt="Achievement">
+
+        <img src="img/cloud.svg" class="cloud-top" id="cloud-top" alt="">
+        <img src="img/cloud-down.svg" class="cloud-bottom" id="cloud-bottom" alt="">
+        
+        <img src="img/ghast.svg" alt="Ghast" class="ghast-img" id="ghast">
+
+        <div class="content-wrapper">
+            <div id="text-screen">
+                <h1>Will<br>you<br>be my<br>valent<br>ine?</h1>
+            </div>
+
+            <div id="btn-screen" class="hidden">
+                <div class="buttons-container">
+                    <button class="mc-button" id="yes-btn">yes</button>
+                    <button class="mc-button" id="no-btn">no :(</button>
+                </div>
+            </div>
+
+            <div id="error-screen" class="hidden">
+                <h1 class="error-text">ERROR<br>404</h1>
+            </div>
+        </div>
+    </div>
+
+    <audio id="sound-yes" src="audio/minecraft-rare-achievement.mp3"></audio>
+    <audio id="sound-no" src="audio/Akira Yamaoka - Blank Fairy.mp3"></audio>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
